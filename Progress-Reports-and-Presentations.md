@@ -4,4 +4,4 @@
 - Milestone 2: https://jhuapl.box.com/s/u9nugsmlzyis2j45xa40gyqwx80ezjnj
 - Milestone 3: https://jhuapl.box.com/s/wyo66neu7ekf6pw0tirzneaq9tztjb0x
 
-- Google: google.com
+- Google: https://google.com
