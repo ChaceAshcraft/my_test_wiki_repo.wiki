@@ -1,3 +1,5 @@
+![](https://github.com/ChaceAshcraft/my_test_wiki_repo/blob/gh-pages/images/logo_final.jpg)
+
 # Welcome to the my_test_wiki_repo wiki!
 
 
